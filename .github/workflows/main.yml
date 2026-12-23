@@ -1,0 +1,17 @@
+name: Build lite-led
+on: [workflow_dispatch, push]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: devkitpro/devkita64:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and Package
+        run: chmod +x build-and-package.sh && ./build-and-package.sh ./output
+      - name: Upload Build
+        uses: actions/upload-artifact@v4
+        with:
+          name: lite-led-30
+          path: output/lite-led/

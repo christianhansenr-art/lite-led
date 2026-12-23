@@ -617,7 +617,7 @@ int main(int argc, char* argv[]) {
                     int lastStatus = batteryStatus;
                     if (batteryCharge <= 5) {
                         batteryStatus = 2;
-                    } else if (batteryCharge <= 15) {
+                    } else if (batteryCharge <= 30) {
                         batteryStatus = 1;
                     } else {
                         batteryStatus = 0;

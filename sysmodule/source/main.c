@@ -481,7 +481,7 @@ static void refreshLiteState(void) {
             if (R_SUCCEEDED(psmGetBatteryChargePercentage(&batteryCharge))) {
                 if (batteryCharge <= 5) {
                     setLiteAnimation(LiteAnimMode_Blink, LITE_FULL_BRIGHTNESS, LITE_BLINK_PERIOD_TICKS / 2);
-                } else if (batteryCharge <= 15) {
+                } else if (batteryCharge <= 30) {
                     setLiteAnimation(LiteAnimMode_Solid, LITE_DIM_BRIGHTNESS, 0);
                 } else {
                     setLiteAnimation(LiteAnimMode_Off, 0, 0);
